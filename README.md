@@ -1,2 +1,3 @@
-# arduino_lisp
-Arduino Lisp
+# Arduino Lisp
+
+A Common Lisp to Ardunio C++ cross compiler.
